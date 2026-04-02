@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<workout_file>
+  <n>Brutal</n>
+  <author></author>
+  <description>Over-under workout: 3×10 min blocks (alternating 2 min @ 90% / 2 min @ 107.5% FTP) with 3 min recoveries.</description>
+  <sportType>bike</sportType>
+  <ftpOverride>268</ftpOverride>
+  <workout>
+    <Warmup Duration="180" PowerLow="0.40" PowerHigh="0.60" />
+    <!-- Block 1 -->
+    <SteadyState Duration="120" Power="0.90" Cadence="90" />
+    <SteadyState Duration="120" Power="1.075" Cadence="90" />
+    <SteadyState Duration="120" Power="0.90" Cadence="90" />
+    <SteadyState Duration="120" Power="1.075" Cadence="90" />
+    <SteadyState Duration="120" Power="0.90" Cadence="90" />
+    <SteadyState Duration="180" Power="0.55" />
+    <!-- Block 2 -->
+    <SteadyState Duration="120" Power="0.90" Cadence="90" />
+    <SteadyState Duration="120" Power="1.075" Cadence="90" />
+    <SteadyState Duration="120" Power="0.90" Cadence="90" />
+    <SteadyState Duration="120" Power="1.075" Cadence="90" />
+    <SteadyState Duration="120" Power="0.90" Cadence="90" />
+    <SteadyState Duration="180" Power="0.55" />
+    <!-- Block 3 -->
+    <SteadyState Duration="120" Power="0.90" Cadence="90" />
+    <SteadyState Duration="120" Power="1.075" Cadence="90" />
+    <SteadyState Duration="120" Power="0.90" Cadence="90" />
+    <SteadyState Duration="120" Power="1.075" Cadence="90" />
+    <SteadyState Duration="120" Power="0.90" Cadence="90" />
+    <Cooldown Duration="180" PowerLow="0.55" PowerHigh="0.35" />
+  </workout>
+</workout_file>

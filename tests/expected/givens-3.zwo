@@ -16,6 +16,6 @@
                 OnDuration="150" OffDuration="300"
                 OnPower="1.18" OffPower="0.55"
                 CadenceLow="90" CadenceHigh="100" />
-    <Cooldown Duration="180" PowerLow="0.30" PowerHigh="0.55" />
+    <Cooldown Duration="180" PowerLow="0.60" PowerHigh="0.35" />
   </workout>
 </workout_file>

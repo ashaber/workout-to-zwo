@@ -114,8 +114,8 @@ Use this mapping to convert each parsed block:
 - `PowerLow` = starting power, `PowerHigh` = ending power (ramps up).
 
 **`<Cooldown>`**
-- `PowerHigh` = starting power, `PowerLow` = ending power (ramps down).
-- This is counterintuitive — the attribute names are inverted relative to direction.
+- `PowerHigh` = starting power, `PowerLow` = ending power (ramps down from PowerHigh to PowerLow).
+- Always set `PowerHigh` > `PowerLow` for a smooth power reduction.
 
 **`<SteadyState>`**
 - Use a single `Power` attribute for a fixed target.
