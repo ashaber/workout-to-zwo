@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<workout_file>
+  <n>Givens -3</n>
+  <author></author>
+  <description>2 sets of 3×2.5 min at 118% FTP with 5 min recovery, 10 min easy spin between sets.</description>
+  <sportType>bike</sportType>
+  <ftpOverride>268</ftpOverride>
+  <workout>
+    <Warmup Duration="180" PowerLow="0.40" PowerHigh="0.60" />
+    <IntervalsT Repeat="3"
+                OnDuration="150" OffDuration="300"
+                OnPower="1.18" OffPower="0.55"
+                CadenceLow="90" CadenceHigh="100" />
+    <FreeRide Duration="600" />
+    <IntervalsT Repeat="3"
+                OnDuration="150" OffDuration="300"
+                OnPower="1.18" OffPower="0.55"
+                CadenceLow="90" CadenceHigh="100" />
+    <Cooldown Duration="180" PowerLow="0.30" PowerHigh="0.55" />
+  </workout>
+</workout_file>
